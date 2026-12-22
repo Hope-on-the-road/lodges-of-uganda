@@ -97,10 +97,6 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <WhatsAppFloat />
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-PTE8ZTZJKN"
-          strategy="afterInteractive"
-        />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
