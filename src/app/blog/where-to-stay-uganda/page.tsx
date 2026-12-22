@@ -396,20 +396,6 @@ export default function WhereToStayUgandaPage() {
           </div>
         </section>
 
-        {/* Jinja image */}
-        <figure>
-          <Image
-            src={`${SUPABASE_IMG}/uganda_1781276710338_5bbx.jpg`}
-            alt="Three people sharing a boda-boda motorcycle ride through Jinja, Uganda — spontaneous and joyful"
-            width={800}
-            height={500}
-            className="rounded-xl w-full"
-          />
-          <figcaption className="text-xs text-olive-dark/50 mt-2">
-            Riding a boda-boda through Jinja with friends — three passengers, no helmets, and big smiles. Local transport is an experience in itself. October 2024. Photo: Mark Suer
-          </figcaption>
-        </figure>
-
         {/* Jinja & Entebbe */}
         <section className="space-y-6">
           <h2 className="font-[family-name:var(--font-heading)] font-bold text-forest text-2xl">

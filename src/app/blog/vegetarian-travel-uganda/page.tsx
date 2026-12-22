@@ -215,8 +215,8 @@ export default function VegetarianTravelUgandaPage() {
 
           <figure className="my-8">
             <Image
-              src={`${SUPABASE_IMG}/uganda_1781276662860_drtd.jpg`}
-              alt="Typical Ugandan vegetarian meal in Butiru — fresh pineapple, avocado, chapati, and beans served on plates"
+              src={`${SUPABASE_IMG}/uganda_1780767475213_trrd.jpg`}
+              alt="Breakfast plate with chapati, avocado and tomato"
               width={800}
               height={500}
               className="rounded-lg w-full"
@@ -241,19 +241,6 @@ export default function VegetarianTravelUgandaPage() {
           <p>
             In towns like Kampala, Fort Portal, or Jinja, you will find restaurants with Indian, Ethiopian, and international menus that offer dedicated vegetarian sections. Uganda&apos;s Indian community has influenced the food scene significantly — samosas, dal, and vegetable curries are common.
           </p>
-
-          <figure className="my-8">
-            <Image
-              src={`${SUPABASE_IMG}/uganda_1781276710338_5bbx.jpg`}
-              alt="Three people sharing a boda-boda motorcycle taxi in Jinja, Uganda — a moment of everyday travel and cultural connection"
-              width={800}
-              height={500}
-              className="rounded-lg w-full"
-            />
-            <figcaption className="text-sm text-olive-dark/50 mt-2">
-              Getting around by boda-boda in Jinja — three on one motorcycle, no helmets, and a lot of laughing. The kind of everyday moment that makes travelling in Uganda memorable.
-            </figcaption>
-          </figure>
 
           <h2 className="font-[family-name:var(--font-heading)] font-bold text-forest text-2xl pt-4">
             The Cultural Side: How Ugandans View Vegetarian Eating

@@ -255,8 +255,8 @@ export default function FoodUgandaSafariLodgesPage() {
 
           <figure className="my-8">
             <Image
-              src={`${SUPABASE_IMG}/uganda_1781276662860_drtd.jpg`}
-              alt="Traditional Ugandan meal in Butiru — fresh pineapple, avocado, chapati, and beans on plates"
+              src={`${SUPABASE_IMG}/uganda_1780767475213_trrd.jpg`}
+              alt="Breakfast plate with chapati, avocado and tomato"
               width={800}
               height={500}
               className="rounded-lg w-full"
