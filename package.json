@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "enrich": "npx tsx scripts/enrich-static-articles.ts",
-    "build": "npx tsx scripts/enrich-static-articles.ts && next build",
+    "build": "node scripts/pruefe-sicherheit.mjs && npx tsx scripts/enrich-static-articles.ts && next build",
     "start": "next start",
     "lint": "eslint"
   },
