@@ -17,7 +17,20 @@ export default function PrivacyPolicyPage() {
         <section>
           <h2 className="font-[family-name:var(--font-heading)] font-bold text-forest text-xl mb-3">Overview</h2>
           <p>
-            This website does not collect personal data through forms or user accounts. We do not use cookies for tracking or advertising purposes.
+            This website does not collect personal data through forms or user accounts. We do not use advertising cookies. We only measure visits with Google Analytics if you consent.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="font-[family-name:var(--font-heading)] font-bold text-forest text-xl mb-3">Google Analytics</h2>
+          <p className="mb-3">
+            {"This website uses Google Analytics 4, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, to measure visits. Google Analytics is only loaded after you click “Allow” in the banner. Without your consent, and after “Decline”, no data is sent to Google Analytics."}
+          </p>
+          <p className="mb-3">
+            {"The data processed includes pages viewed, time of visit, referring page, device and browser details and an approximate location. The cookies _ga and _ga_* are set (stored for up to 2 years). Event data is deleted in Google Analytics after 14 months at the latest. Data may be transferred to the USA (EU-US Data Privacy Framework or Standard Contractual Clauses)."}
+          </p>
+          <p className="mb-3">
+            {"The legal basis is your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG). You can withdraw it at any time for the future via “Cookie settings” at the bottom of each page. Your choice is stored in your browser (local storage) for 12 months."}
           </p>
         </section>
 
